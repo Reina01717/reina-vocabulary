@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reina Vocabulary</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#2f2a25;--muted:#756b61;--main:#4f6f52;--soft:#e8e0d8;--line:#e2d9cf;--accent:#b76745;}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);margin:0;padding:18px;color:var(--ink)}
+.app{max-width:980px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:26px;margin:8px 0 4px}.sub{color:var(--muted);margin-bottom:16px}.tabs,.topbar,.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+input,select,textarea{border:1px solid var(--line);border-radius:16px;padding:10px 14px;background:white;color:var(--ink);font:inherit}
+input{flex:1;min-width:210px}textarea{width:100%;box-sizing:border-box;min-height:78px;border-radius:14px}
+button{border:0;border-radius:999px;padding:10px 14px;background:var(--main);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:var(--soft);color:var(--ink)}button.warn{background:var(--accent)}
+button.active{outline:3px solid rgba(79,111,82,.25)}
+.card{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.08);min-height:420px}
+.word{font-size:42px;font-weight:850;letter-spacing:.3px}.meta{color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 16px}
+.pill{background:var(--soft);border-radius:999px;padding:5px 10px;font-size:13px}.label{font-size:12px;color:#8d8278;font-weight:850;margin-top:18px;letter-spacing:.06em}
+.core{font-size:23px;font-weight:850;margin-top:4px}.meanings{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.meaning{background:#f2eee9;padding:8px 11px;border-radius:12px;font-weight:700}
+.example{font-size:20px;line-height:1.5;margin-top:4px}.jp{color:#5f574f;margin-top:2px}.note{background:#fff8ef;border:1px solid #ead8c7;border-radius:14px;padding:12px;margin-top:8px;line-height:1.55}
+.list{margin:8px 0 0;padding-left:20px;line-height:1.7}.hidden{display:none}.blur{filter:blur(7px);user-select:none}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.grid{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:9px}
+.mini{background:white;border:1px solid var(--line);border-radius:14px;padding:12px;cursor:pointer}.mini b{display:block}.mini span{color:var(--muted);font-size:13px}
+.modeBox{background:white;border-radius:20px;padding:18px;margin-top:18px;border:1px solid var(--line)}.answer{display:none;margin-top:12px}.answer.show{display:block}.stats{color:var(--muted);font-size:14px}
+.checkCard{cursor:pointer;text-align:center;display:flex;flex-direction:column;justify-content:center}.checkHint{font-size:15px;color:var(--muted);margin-top:12px}
+.resultOK{background:#eef8ee;border-color:#b6d8b6}.resultNG{background:#fff1eb;border-color:#e4b79e}
+@media(max-width:640px){.word{font-size:34px}.card{padding:20px}body{padding:12px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><div><h1>Reina Vocabulary</h1><div class="sub">URL公開用。単語カード・チェックカード・文脈訳トレーニング。</div></div><div class="stats" id="loadState">読み込み中…</div></div>
+
+  <div class="tabs">
+    <button id="tabStudy" class="active" onclick="setMode('study')">📚 通常カード</button>
+    <button id="tabCheck" class="secondary" onclick="setMode('check')">✅ チェックカード</button>
+    <button id="tabQuiz" class="secondary" onclick="setMode('quiz')">📖 文脈問題</button>
+  </div>
+
+  <div class="topbar">
+    <input id="search" placeholder="単語を検索 例：regard / run out of" oninput="applySearch()">
+    <select id="filter" onchange="applySearch()"><option value="all">全部</option><option value="phrase">熟語</option><option value="poly">多義語っぽい単語</option></select>
+    <button onclick="randomCard()">🎲 ランダム</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="speakCurrent()">🔊 発音</button>
+    <button id="autoBtn" class="secondary" onclick="toggleAutoSpeak()">自動発音 ON</button>
+    <button class="secondary" onclick="markWeak()">⭐ 苦手/重要</button>
+    <button class="secondary" onclick="showWeak()">⭐だけ表示</button>
+    <select id="voiceRate" onchange="rate=parseFloat(this.value)"><option value="0.8">ゆっくり</option><option value="1" selected>普通</option><option value="1.2">速め</option></select>
+  </div>
+
+  <div id="studyView">
+    <div class="card">
+      <div class="word" id="word"></div><div class="meta"><span class="pill" id="pron"></span><span class="pill" id="pos"></span><span class="pill" id="star"></span></div>
+      <div id="answerArea">
+        <div class="label">CORE IMAGE</div><div class="core" id="core"></div>
+        <div class="label">MEANINGS</div><div class="meanings" id="meanings"></div>
+        <div class="label">EXAMPLE</div><div class="example" id="example"></div><div class="jp" id="jp"></div>
+        <div class="label">DERIVATIVES / RELATED</div><ul class="list" id="family"></ul>
+        <div class="label">NUANCE</div><div class="note" id="nuance"></div>
+      </div>
+    </div>
+    <div class="nav"><button class="secondary" onclick="prev()">← 前へ</button><div class="stats" id="count"></div><button class="secondary" onclick="next()">次へ →</button></div>
+  </div>
+
+  <div id="checkView" class="hidden">
+    <div class="card checkCard" onclick="toggleCheckAnswer()">
+      <div class="word" id="checkWord"></div><div class="meta" style="justify-content:center"><span class="pill" id="checkPron"></span><span class="pill" id="checkPos"></span></div>
+      <div id="checkAnswer" class="hidden">
+        <div class="label">CORE IMAGE</div><div class="core" id="checkCore"></div>
+        <div class="label">MEANINGS</div><div class="meanings" id="checkMeanings"></div>
+        <div class="label">EXAMPLE</div><div class="example" id="checkExample"></div><div class="jp" id="checkJp"></div>
+      </div>
+      <div class="checkHint" id="checkHint">タップして答え表示</div>
+    </div>
+    <div class="nav"><button class="secondary" onclick="prev()">← 前へ</button><div><button onclick="markKnown()">覚えた</button> <button class="warn" onclick="markWeak()">まだ怪しい</button></div><button class="secondary" onclick="next()">次へ →</button></div>
+  </div>
+
+  <div id="quizView" class="hidden">
+    <div class="modeBox">
+      <h2>📖 文脈訳トレーニング</h2>
+      <div class="stats">訳を入力して「判定」。完全一致だけじゃなく、重要語が入っているかでゆるく判定するよ。</div>
+      <p><b id="qExample"></b></p>
+      <textarea id="userAnswer" placeholder="ここに自分の訳を書く"></textarea>
+      <div class="controls" style="margin-top:10px">
+        <button onclick="judgeAnswer()">判定する</button>
+        <button class="secondary" onclick="showQuizAnswer()">答えを見る</button>
+        <button class="secondary" onclick="newQuestion()">別の問題</button>
+      </div>
+      <div class="answer note" id="judgeBox"></div>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+let allCards=[], cards=[], index=0, mode='study', rate=1, autoSpeak=true, checkShown=false, weak=JSON.parse(localStorage.getItem('reina_vocab_weak')||'[]'), known=JSON.parse(localStorage.getItem('reina_vocab_known')||'[]'), onlyWeak=false, qIndex=0;
+
+async function loadWords(){
+  try{
+    const res=await fetch('words.json?ts=' + Date.now());
+    allCards=await res.json();
+    document.getElementById('loadState').textContent=`${allCards.length}語`;
+  }catch(e){
+    document.getElementById('loadState').textContent='words.jsonを読み込めません';
+    allCards=[];
+  }
+  cards=[...allCards]; buildGrid(); render(); newQuestion();
+}
+function setMode(m){mode=m; ['study','check','quiz'].forEach(x=>document.getElementById(x+'View').classList.toggle('hidden',x!==m)); ['Study','Check','Quiz'].forEach(x=>{let b=document.getElementById('tab'+x); b.className='secondary';}); document.getElementById('tab'+m[0].toUpperCase()+m.slice(1)).className='active'; checkShown=false; render(); if(m==='quiz') newQuestion();}
+function isPhrase(c){return c.word.includes(' ')||c.word.includes(' A ')} function isPoly(c){return (c.meanings||[]).length>=3}
+function applySearch(){const q=document.getElementById('search').value.trim().toLowerCase(), f=document.getElementById('filter').value; cards=allCards.filter(c=>{const text=[c.word,c.core,c.pos,(c.meanings||[]).join(' '),(c.family||[]).join(' '),c.nuance].join(' ').toLowerCase(); if(q&&!text.includes(q))return false; if(f==='phrase'&&!isPhrase(c))return false; if(f==='poly'&&!isPoly(c))return false; if(onlyWeak&&!weak.includes(c.word))return false; return true}); index=0; buildGrid(); render(); newQuestion();}
+function current(){return cards[index]||{}}
+function render(){if(!cards.length){document.getElementById('word').textContent='No cards';return} if(index>=cards.length)index=0; const c=current(); renderStudy(c); renderCheck(c); document.getElementById('count').textContent=`${index+1} / ${cards.length}（全${allCards.length}語）`; if(autoSpeak && mode!=='quiz') setTimeout(()=>speakCurrent(),120)}
+function renderStudy(c){word.textContent=c.word; pron.textContent=c.pron||''; pos.textContent=c.pos||''; star.textContent=weak.includes(c.word)?'⭐重要':(known.includes(c.word)?'✅覚えた':''); core.textContent='🌟 '+(c.core||''); meanings.innerHTML=(c.meanings||[]).map(m=>`<span class="meaning">${esc(m)}</span>`).join(''); example.textContent=c.example||''; jp.textContent=c.jp||''; family.innerHTML=(c.family||[]).length?(c.family||[]).map(x=>`<li>${esc(x)}</li>`).join(''):'<li>必要に応じて追加予定</li>'; nuance.textContent=c.nuance||'必要に応じて追加予定。'}
+function renderCheck(c){checkWord.textContent=c.word; checkPron.textContent=c.pron||''; checkPos.textContent=c.pos||''; checkCore.textContent='🌟 '+(c.core||''); checkMeanings.innerHTML=(c.meanings||[]).map(m=>`<span class="meaning">${esc(m)}</span>`).join(''); checkExample.textContent=c.example||''; checkJp.textContent=c.jp||''; checkAnswer.classList.toggle('hidden',!checkShown); checkHint.textContent=checkShown?'タップして隠す':'タップして答え表示'}
+function buildGrid(){grid.innerHTML=''; cards.forEach((c,i)=>{const d=document.createElement('div');d.className='mini';d.innerHTML=`<b>${esc(c.word)}</b><span>${esc((c.meanings||[])[0]||'')}</span>`;d.onclick=()=>{index=i;checkShown=false;render();scrollTo({top:0,behavior:'smooth'})};grid.appendChild(d)})}
+function speak(text){speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=rate; speechSynthesis.speak(u)}
+function speakCurrent(){const w=(current().word||'').replace(' A ',' something '); if(w)speak(w)}
+function next(){index=(index+1)%cards.length;checkShown=false;render()} function prev(){index=(index-1+cards.length)%cards.length;checkShown=false;render()} function randomCard(){index=Math.floor(Math.random()*cards.length);checkShown=false;render()}
+function toggleAutoSpeak(){autoSpeak=!autoSpeak; autoBtn.textContent='自動発音 '+(autoSpeak?'ON':'OFF'); autoBtn.className=autoSpeak?'secondary':'warn'}
+function toggleCheckAnswer(){checkShown=!checkShown; renderCheck(current())}
+function markWeak(){const w=current().word; weak=weak.includes(w)?weak.filter(x=>x!==w):[...weak,w]; localStorage.setItem('reina_vocab_weak',JSON.stringify(weak)); render()}
+function markKnown(){const w=current().word; if(!known.includes(w))known.push(w); weak=weak.filter(x=>x!==w); localStorage.setItem('reina_vocab_known',JSON.stringify(known)); localStorage.setItem('reina_vocab_weak',JSON.stringify(weak)); next()}
+function showWeak(){onlyWeak=!onlyWeak;applySearch()}
+function newQuestion(){if(!cards.length)return; qIndex=Math.floor(Math.random()*cards.length); qExample.textContent=cards[qIndex].example||cards[qIndex].word; userAnswer.value=''; judgeBox.className='answer note'; judgeBox.innerHTML=''}
+function normalize(s){return String(s||'').toLowerCase().replace(/[。、．.，,！!？?\s]/g,'').replace(/[ぁ-ん]/g,ch=>String.fromCharCode(ch.charCodeAt(0)+0x60))}
+function judgeAnswer(){const c=cards[qIndex]; const ans=normalize(userAnswer.value); const refs=(c.quiz_answers&&c.quiz_answers.length?c.quiz_answers:[c.jp]).map(normalize); let exact=refs.some(r=>ans===r); const key=(c.meanings||[]).flatMap(m=>String(m).split(/[・／/、,]/)).map(normalize).filter(x=>x.length>=2); const hit=key.filter(k=>ans.includes(k)); let ok=exact || hit.length>=1 || normalize(c.jp).split('').filter(ch=>ans.includes(ch)).length>=Math.min(8, Math.floor(normalize(c.jp).length*0.45)); judgeBox.className='answer note show '+(ok?'resultOK':'resultNG'); judgeBox.innerHTML=`<b>${ok?'たぶん正解！':'惜しい/確認しよう'}</b><br><b>模範訳：</b>${esc(c.jp||'')}<br><b>ポイント：</b>${esc(c.word)} = ${esc(c.core||'')}<br><b>意味：</b>${esc((c.meanings||[]).join('・'))}<br><span class="stats">※自動判定はゆるめ。ニュアンスが合っているか最後は模範訳で確認。</span>`}
+function showQuizAnswer(){const c=cards[qIndex]; judgeBox.className='answer note show'; judgeBox.innerHTML=`<b>模範訳：</b>${esc(c.jp||'')}<br><b>ポイント：</b>${esc(c.word)} = ${esc(c.core||'')}<br><b>意味：</b>${esc((c.meanings||[]).join('・'))}`}
+function esc(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')next(); if(e.key==='ArrowLeft')prev(); if(e.key===' '){e.preventDefault(); if(mode==='check')toggleCheckAnswer(); else speakCurrent();}})
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+loadWords();
+</script>
+</body>
+</html>

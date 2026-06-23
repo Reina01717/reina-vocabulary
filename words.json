@@ -1,0 +1,2951 @@
+[
+  {
+    "word": "all or nothing",
+    "pron": "オール オア ナッシング",
+    "pos": "熟語",
+    "core": "全部かゼロか",
+    "meanings": [
+      "一か八か",
+      "全か無か"
+    ],
+    "example": "It was an all-or-nothing decision.",
+    "jp": "それは一か八かの決断だった。",
+    "family": [],
+    "nuance": "中間がない状況。",
+    "quiz_answers": [
+      "それは一か八かの決断だった。",
+      "それは一か八かの決断だった"
+    ]
+  },
+  {
+    "word": "altogether",
+    "pron": "オルトゥゲザー",
+    "pos": "副詞",
+    "core": "全部を一つにまとめて",
+    "meanings": [
+      "完全に",
+      "全部で",
+      "概して"
+    ],
+    "example": "There were ten people altogether.",
+    "jp": "全部で10人いた。",
+    "family": [
+      "all together みんな一緒に"
+    ],
+    "nuance": "altogetherとall togetherは別。",
+    "quiz_answers": [
+      "全部で10人いた。",
+      "全部で10人いた"
+    ]
+  },
+  {
+    "word": "apt",
+    "pron": "アプト",
+    "pos": "形容詞",
+    "core": "ある方向にしやすい・適した",
+    "meanings": [
+      "〜しがちな",
+      "適切な"
+    ],
+    "example": "He is apt to forget things.",
+    "jp": "彼は物事を忘れがちだ。",
+    "family": [
+      "aptly 適切に"
+    ],
+    "nuance": "be apt toはtend toに近いが硬め。",
+    "quiz_answers": [
+      "彼は物事を忘れがちだ。",
+      "彼は物事を忘れがちだ"
+    ]
+  },
+  {
+    "word": "at once",
+    "pron": "アット ワンス",
+    "pos": "熟語",
+    "core": "一つの瞬間で",
+    "meanings": [
+      "すぐに",
+      "同時に"
+    ],
+    "example": "Come here at once.",
+    "jp": "すぐここに来なさい。",
+    "family": [],
+    "nuance": "right awayに近い。文脈で「同時に」にもなる。",
+    "quiz_answers": [
+      "すぐここに来なさい。",
+      "すぐここに来なさい"
+    ]
+  },
+  {
+    "word": "attempt",
+    "pron": "アテンプト",
+    "pos": "名詞・動詞",
+    "core": "成功するか分からないがやってみる",
+    "meanings": [
+      "試み",
+      "試みる"
+    ],
+    "example": "She attempted to open the door.",
+    "jp": "彼女はドアを開けようと試みた。",
+    "family": [
+      "attempted 未遂の"
+    ],
+    "nuance": "tryより硬い。成功しなかった可能性も感じる。",
+    "quiz_answers": [
+      "彼女はドアを開けようと試みた。",
+      "彼女はドアを開けようと試みた"
+    ]
+  },
+  {
+    "word": "barely",
+    "pron": "ベアリー",
+    "pos": "副詞",
+    "core": "ぎりぎりでほとんどない",
+    "meanings": [
+      "かろうじて",
+      "ほとんど〜ない"
+    ],
+    "example": "I could barely hear him.",
+    "jp": "私は彼の声がほとんど聞こえなかった。",
+    "family": [
+      "bare 裸の・むき出しの"
+    ],
+    "nuance": "almost notの感じ。",
+    "quiz_answers": [
+      "私は彼の声がほとんど聞こえなかった。",
+      "私は彼の声がほとんど聞こえなかった"
+    ]
+  },
+  {
+    "word": "be intended to do",
+    "pron": "ビー インテンディッド トゥ",
+    "pos": "熟語",
+    "core": "そうする目的で作られている",
+    "meanings": [
+      "〜することを意図している",
+      "〜するためのものだ"
+    ],
+    "example": "This book is intended to help beginners.",
+    "jp": "この本は初心者を助けるためのものだ。",
+    "family": [
+      "intend 意図する",
+      "intention 意図"
+    ],
+    "nuance": "be meant toに近い。",
+    "quiz_answers": [
+      "この本は初心者を助けるためのものだ。",
+      "この本は初心者を助けるためのものだ"
+    ]
+  },
+  {
+    "word": "be intent on doing",
+    "pron": "ビー インテント オン",
+    "pos": "熟語",
+    "core": "心の矢印が一点に向いている",
+    "meanings": [
+      "〜することに集中している",
+      "〜しようと決意している"
+    ],
+    "example": "He is intent on winning.",
+    "jp": "彼は勝つことに集中している。",
+    "family": [
+      "intent 意図・集中した"
+    ],
+    "nuance": "ただのwantより集中・決意が強い。",
+    "quiz_answers": [
+      "彼は勝つことに集中している。",
+      "彼は勝つことに集中している"
+    ]
+  },
+  {
+    "word": "be worth",
+    "pron": "ビー ワース",
+    "pos": "熟語",
+    "core": "それだけの価値がある",
+    "meanings": [
+      "〜の価値がある",
+      "〜する価値がある"
+    ],
+    "example": "This book is worth reading.",
+    "jp": "この本は読む価値がある。",
+    "family": [
+      "worthwhile 価値がある"
+    ],
+    "nuance": "worth doingで「〜する価値がある」。",
+    "quiz_answers": [
+      "この本は読む価値がある。",
+      "この本は読む価値がある"
+    ]
+  },
+  {
+    "word": "below",
+    "pron": "ビロウ",
+    "pos": "前置詞・副詞",
+    "core": "基準より下に",
+    "meanings": [
+      "〜の下に",
+      "下で"
+    ],
+    "example": "The temperature fell below zero.",
+    "jp": "気温は0度未満に下がった。",
+    "family": [
+      "below average 平均以下"
+    ],
+    "nuance": "underより位置・数値の下に広く使う。",
+    "quiz_answers": [
+      "気温は0度未満に下がった。",
+      "気温は0度未満に下がった"
+    ]
+  },
+  {
+    "word": "bill",
+    "pron": "ビル",
+    "pos": "名詞",
+    "core": "人に示される紙・くちばし",
+    "meanings": [
+      "請求書",
+      "法案",
+      "紙幣",
+      "くちばし"
+    ],
+    "example": "The bill was passed.",
+    "jp": "その法案は可決された。",
+    "family": [
+      "billing 請求",
+      "billboard 掲示板"
+    ],
+    "nuance": "紙→請求書・法案・紙幣。鳥のbillはくちばし。",
+    "quiz_answers": [
+      "その法案は可決された。",
+      "その法案は可決された"
+    ]
+  },
+  {
+    "word": "blow",
+    "pron": "ブロウ",
+    "pos": "動詞・名詞",
+    "core": "空気が勢いよく動く",
+    "meanings": [
+      "吹く",
+      "吹き飛ばす",
+      "打撃"
+    ],
+    "example": "The wind blew hard.",
+    "jp": "風が強く吹いた。",
+    "family": [
+      "blew 過去形",
+      "blown 過去分詞"
+    ],
+    "nuance": "風・息・爆発など、勢いのある空気の動き。",
+    "quiz_answers": [
+      "風が強く吹いた。",
+      "風が強く吹いた"
+    ]
+  },
+  {
+    "word": "bore",
+    "pron": "ボア",
+    "pos": "動詞",
+    "core": "心に穴が空くほど退屈させる",
+    "meanings": [
+      "退屈させる",
+      "穴を開ける"
+    ],
+    "example": "The long speech bored me.",
+    "jp": "長いスピーチは私を退屈させた。",
+    "family": [
+      "boring 退屈な",
+      "bored 退屈している"
+    ],
+    "nuance": "boredは人の気持ち、boringは物事の性質。",
+    "quiz_answers": [
+      "長いスピーチは私を退屈させた。",
+      "長いスピーチは私を退屈させた"
+    ]
+  },
+  {
+    "word": "bother",
+    "pron": "バザー",
+    "pos": "動詞・名詞",
+    "core": "心をちょんちょん邪魔する",
+    "meanings": [
+      "悩ませる",
+      "邪魔する",
+      "わざわざ〜する"
+    ],
+    "example": "Don’t bother him.",
+    "jp": "彼の邪魔をしないで。",
+    "family": [
+      "bothersome 面倒な"
+    ],
+    "nuance": "annoyより小さく継続的に邪魔する感じもある。",
+    "quiz_answers": [
+      "彼の邪魔をしないで。",
+      "彼の邪魔をしないで"
+    ]
+  },
+  {
+    "word": "broadcast",
+    "pron": "ブロードキャスト",
+    "pos": "動詞・名詞",
+    "core": "広い範囲に投げ広げる",
+    "meanings": [
+      "放送する",
+      "広める",
+      "放送"
+    ],
+    "example": "The news was broadcast live.",
+    "jp": "そのニュースは生放送された。",
+    "family": [
+      "broad 広い",
+      "cast 投げる",
+      "broadcaster 放送者"
+    ],
+    "nuance": "「広く＋投げる」から、情報や番組を広く届ける。",
+    "quiz_answers": [
+      "そのニュースは生放送された。",
+      "そのニュースは生放送された"
+    ]
+  },
+  {
+    "word": "cliff",
+    "pron": "クリフ",
+    "pos": "名詞",
+    "core": "急に切り立った崖",
+    "meanings": [
+      "崖"
+    ],
+    "example": "The house stands on a cliff.",
+    "jp": "その家は崖の上に立っている。",
+    "family": [],
+    "nuance": "rockは岩、cliffは切り立った地形。",
+    "quiz_answers": [
+      "その家は崖の上に立っている。",
+      "その家は崖の上に立っている"
+    ]
+  },
+  {
+    "word": "conductor",
+    "pron": "コンダクター",
+    "pos": "名詞",
+    "core": "流れを導く人・もの",
+    "meanings": [
+      "指揮者",
+      "車掌",
+      "導体"
+    ],
+    "example": "The conductor raised his hand.",
+    "jp": "指揮者は手を上げた。",
+    "family": [
+      "conduct 実施する・導く",
+      "conductive 伝導性の"
+    ],
+    "nuance": "導く→指揮者・車掌・電気を通す物。",
+    "quiz_answers": [
+      "指揮者は手を上げた。",
+      "指揮者は手を上げた"
+    ]
+  },
+  {
+    "word": "consistent",
+    "pron": "コンシステント",
+    "pos": "形容詞",
+    "core": "中身がずっと同じ方向でブレない",
+    "meanings": [
+      "一貫した",
+      "矛盾しない"
+    ],
+    "example": "Her story was consistent.",
+    "jp": "彼女の話は一貫していた。",
+    "family": [
+      "consistency 一貫性",
+      "consistently 一貫して"
+    ],
+    "nuance": "constantは変わらない、consistentは矛盾せずブレない。",
+    "quiz_answers": [
+      "彼女の話は一貫していた。",
+      "彼女の話は一貫していた"
+    ]
+  },
+  {
+    "word": "continent",
+    "pron": "コンティネント",
+    "pos": "名詞",
+    "core": "大きく連なった陸地",
+    "meanings": [
+      "大陸"
+    ],
+    "example": "Africa is a continent.",
+    "jp": "アフリカは大陸だ。",
+    "family": [
+      "continental 大陸の"
+    ],
+    "nuance": "countryよりずっと大きい区分。",
+    "quiz_answers": [
+      "アフリカは大陸だ。",
+      "アフリカは大陸だ"
+    ]
+  },
+  {
+    "word": "counterproductive",
+    "pron": "カウンタープロダクティヴ",
+    "pos": "形容詞",
+    "core": "逆に成果を壊す",
+    "meanings": [
+      "逆効果の"
+    ],
+    "example": "Too much pressure is counterproductive.",
+    "jp": "過度な圧力は逆効果だ。",
+    "family": [
+      "productive 生産的な",
+      "counter- 反対の"
+    ],
+    "nuance": "productiveの反対方向へ働く。",
+    "quiz_answers": [
+      "過度な圧力は逆効果だ。",
+      "過度な圧力は逆効果だ"
+    ]
+  },
+  {
+    "word": "decade",
+    "pron": "デケイド",
+    "pos": "名詞",
+    "core": "10年のまとまり",
+    "meanings": [
+      "10年間"
+    ],
+    "example": "A decade has passed.",
+    "jp": "10年が過ぎた。",
+    "family": [],
+    "nuance": "centuryは100年。",
+    "quiz_answers": [
+      "10年が過ぎた。",
+      "10年が過ぎた"
+    ]
+  },
+  {
+    "word": "deserve",
+    "pron": "ディザーヴ",
+    "pos": "動詞",
+    "core": "それを受けるだけの価値がある",
+    "meanings": [
+      "〜に値する",
+      "〜を受けるにふさわしい"
+    ],
+    "example": "You deserve a break.",
+    "jp": "あなたは休むに値する。",
+    "family": [
+      "deserved 当然の",
+      "deserving ふさわしい"
+    ],
+    "nuance": "good/badどちらにも使う。罰に値する、賞賛に値するなど。",
+    "quiz_answers": [
+      "あなたは休むに値する。",
+      "あなたは休むに値する"
+    ]
+  },
+  {
+    "word": "desire",
+    "pron": "ディザイア",
+    "pos": "名詞・動詞",
+    "core": "心が強く引っ張られる",
+    "meanings": [
+      "強い願望",
+      "強く望む"
+    ],
+    "example": "She has a strong desire to learn.",
+    "jp": "彼女には学びたいという強い願望がある。",
+    "family": [
+      "desirable 望ましい"
+    ],
+    "nuance": "wantより強く硬め。",
+    "quiz_answers": [
+      "彼女には学びたいという強い願望がある。",
+      "彼女には学びたいという強い願望がある"
+    ]
+  },
+  {
+    "word": "dialogue",
+    "pron": "ダイアログ",
+    "pos": "名詞",
+    "core": "二人以上の言葉のやりとり",
+    "meanings": [
+      "対話",
+      "会話"
+    ],
+    "example": "The story has a lot of dialogue.",
+    "jp": "その物語には会話が多い。",
+    "family": [
+      "monologue 独白"
+    ],
+    "nuance": "conversationより文章・劇・議論の会話に使いやすい。",
+    "quiz_answers": [
+      "その物語には会話が多い。",
+      "その物語には会話が多い"
+    ]
+  },
+  {
+    "word": "dig",
+    "pron": "ディグ",
+    "pos": "動詞",
+    "core": "下へ掘って中を探る",
+    "meanings": [
+      "掘る",
+      "掘り出す",
+      "調べる"
+    ],
+    "example": "They dug a deep hole.",
+    "jp": "彼らは深い穴を掘った。",
+    "family": [
+      "dug 過去形・過去分詞",
+      "dig into 詳しく調べる"
+    ],
+    "nuance": "物理的に掘るだけでなく、情報を掘るイメージもある。",
+    "quiz_answers": [
+      "彼らは深い穴を掘った。",
+      "彼らは深い穴を掘った"
+    ]
+  },
+  {
+    "word": "discontent",
+    "pron": "ディスコンテント",
+    "pos": "名詞・形容詞",
+    "core": "満たされず不満がある",
+    "meanings": [
+      "不満",
+      "不満な"
+    ],
+    "example": "There was growing discontent among workers.",
+    "jp": "労働者の間で不満が高まっていた。",
+    "family": [
+      "content 満足した",
+      "discontented 不満な"
+    ],
+    "nuance": "dissatisfactionに近い。",
+    "quiz_answers": [
+      "労働者の間で不満が高まっていた。",
+      "労働者の間で不満が高まっていた"
+    ]
+  },
+  {
+    "word": "distinction",
+    "pron": "ディスティンクション",
+    "pos": "名詞",
+    "core": "はっきり分ける線",
+    "meanings": [
+      "区別",
+      "違い",
+      "優秀さ"
+    ],
+    "example": "There is a clear distinction between them.",
+    "jp": "それらの間には明確な違いがある。",
+    "family": [
+      "distinct 明確に異なる",
+      "distinguish 区別する"
+    ],
+    "nuance": "differenceより「区別する線」が強い。",
+    "quiz_answers": [
+      "それらの間には明確な違いがある。",
+      "それらの間には明確な違いがある"
+    ]
+  },
+  {
+    "word": "distort",
+    "pron": "ディストート",
+    "pos": "動詞",
+    "core": "形や意味をねじ曲げる",
+    "meanings": [
+      "ゆがめる",
+      "歪曲する"
+    ],
+    "example": "The mirror distorted her face.",
+    "jp": "その鏡は彼女の顔をゆがめた。",
+    "family": [
+      "distortion ゆがみ・歪曲",
+      "distorted ゆがんだ"
+    ],
+    "nuance": "物の形にも、事実・意味にも使える。",
+    "quiz_answers": [
+      "その鏡は彼女の顔をゆがめた。",
+      "その鏡は彼女の顔をゆがめた"
+    ]
+  },
+  {
+    "word": "divine",
+    "pron": "ディヴァイン",
+    "pos": "形容詞・動詞",
+    "core": "神に関わるほど特別",
+    "meanings": [
+      "神の",
+      "神聖な",
+      "推測する"
+    ],
+    "example": "They believed in divine power.",
+    "jp": "彼らは神聖な力を信じていた。",
+    "family": [
+      "divinity 神性"
+    ],
+    "nuance": "形容詞では神の。動詞では見抜く・推測する意味もある。",
+    "quiz_answers": [
+      "彼らは神聖な力を信じていた。",
+      "彼らは神聖な力を信じていた"
+    ]
+  },
+  {
+    "word": "do away with",
+    "pron": "ドゥ アウェイ ウィズ",
+    "pos": "熟語",
+    "core": "不要なものをなくしてしまう",
+    "meanings": [
+      "廃止する",
+      "処分する"
+    ],
+    "example": "They did away with the old rule.",
+    "jp": "彼らは古い規則を廃止した。",
+    "family": [],
+    "nuance": "abolishに近いが口語でも使う。",
+    "quiz_answers": [
+      "彼らは古い規則を廃止した。",
+      "彼らは古い規則を廃止した"
+    ]
+  },
+  {
+    "word": "doom",
+    "pron": "ドゥーム",
+    "pos": "名詞・動詞",
+    "core": "悪い運命に閉じ込める",
+    "meanings": [
+      "破滅",
+      "運命づける"
+    ],
+    "example": "The plan was doomed to fail.",
+    "jp": "その計画は失敗する運命だった。",
+    "family": [
+      "doomed 破滅する運命の"
+    ],
+    "nuance": "暗く重い運命の語感。",
+    "quiz_answers": [
+      "その計画は失敗する運命だった。",
+      "その計画は失敗する運命だった"
+    ]
+  },
+  {
+    "word": "duplication",
+    "pron": "デュープリケイション",
+    "pos": "名詞",
+    "core": "同じものをもう一つ作ること",
+    "meanings": [
+      "複製",
+      "重複"
+    ],
+    "example": "Avoid unnecessary duplication.",
+    "jp": "不要な重複を避けなさい。",
+    "family": [
+      "duplicate 複製する・複製品"
+    ],
+    "nuance": "copyより硬い。重複の悪い意味もある。",
+    "quiz_answers": [
+      "不要な重複を避けなさい。",
+      "不要な重複を避けなさい"
+    ]
+  },
+  {
+    "word": "duties",
+    "pron": "デューティーズ",
+    "pos": "名詞",
+    "core": "やるべき責任・役目",
+    "meanings": [
+      "義務",
+      "職務"
+    ],
+    "example": "She carried out her duties.",
+    "jp": "彼女は職務を果たした。",
+    "family": [
+      "duty 義務",
+      "tax duty 関税"
+    ],
+    "nuance": "responsibilityより、役目として求められること。",
+    "quiz_answers": [
+      "彼女は職務を果たした。",
+      "彼女は職務を果たした"
+    ]
+  },
+  {
+    "word": "ease",
+    "pron": "イーズ",
+    "pos": "名詞・動詞",
+    "core": "きつさがゆるむ",
+    "meanings": [
+      "楽さ",
+      "安心",
+      "和らげる"
+    ],
+    "example": "This medicine eased the pain.",
+    "jp": "この薬は痛みを和らげた。",
+    "family": [
+      "easy 簡単な",
+      "easily 簡単に"
+    ],
+    "nuance": "relieveに近い。easeは緊張や痛みがゆるむ感じ。",
+    "quiz_answers": [
+      "この薬は痛みを和らげた。",
+      "この薬は痛みを和らげた"
+    ]
+  },
+  {
+    "word": "elastic",
+    "pron": "イラスティック",
+    "pos": "形容詞・名詞",
+    "core": "伸びても戻る",
+    "meanings": [
+      "弾力のある",
+      "ゴムひも"
+    ],
+    "example": "This material is elastic.",
+    "jp": "この素材は弾力がある。",
+    "family": [
+      "elasticity 弾力性"
+    ],
+    "nuance": "flexibleは曲がる柔軟性、elasticは戻る力。",
+    "quiz_answers": [
+      "この素材は弾力がある。",
+      "この素材は弾力がある"
+    ]
+  },
+  {
+    "word": "elect",
+    "pron": "イレクト",
+    "pos": "動詞",
+    "core": "選んで立場に就かせる",
+    "meanings": [
+      "選出する"
+    ],
+    "example": "They elected her mayor.",
+    "jp": "彼らは彼女を市長に選んだ。",
+    "family": [
+      "election 選挙",
+      "elector 有権者"
+    ],
+    "nuance": "chooseより公的・正式に選ぶ感じ。",
+    "quiz_answers": [
+      "彼らは彼女を市長に選んだ。",
+      "彼らは彼女を市長に選んだ"
+    ]
+  },
+  {
+    "word": "elevation",
+    "pron": "エレヴェイション",
+    "pos": "名詞",
+    "core": "高く上がった位置・高さ",
+    "meanings": [
+      "標高",
+      "上昇",
+      "高い場所"
+    ],
+    "example": "The city is at a high elevation.",
+    "jp": "その都市は標高が高い。",
+    "family": [
+      "elevate 上げる",
+      "elevator エレベーター"
+    ],
+    "nuance": "heightより地理・標高でよく使う。",
+    "quiz_answers": [
+      "その都市は標高が高い。",
+      "その都市は標高が高い"
+    ]
+  },
+  {
+    "word": "entire",
+    "pron": "エンタイア",
+    "pos": "形容詞",
+    "core": "一つ丸ごと全部",
+    "meanings": [
+      "全体の",
+      "全部の"
+    ],
+    "example": "I read the entire book.",
+    "jp": "私はその本を丸ごと読んだ。",
+    "family": [
+      "entirely 完全に"
+    ],
+    "nuance": "wholeに近いが少し硬め。",
+    "quiz_answers": [
+      "私はその本を丸ごと読んだ。",
+      "私はその本を丸ごと読んだ"
+    ]
+  },
+  {
+    "word": "erase",
+    "pron": "イレイス",
+    "pos": "動詞",
+    "core": "跡を消してなかったことにする",
+    "meanings": [
+      "消す",
+      "消去する"
+    ],
+    "example": "Please erase this line.",
+    "jp": "この線を消してください。",
+    "family": [
+      "eraser 消しゴム",
+      "erasure 消去"
+    ],
+    "nuance": "deleteはデータ削除寄り、eraseは跡を消す感じ。",
+    "quiz_answers": [
+      "この線を消してください。",
+      "この線を消してください"
+    ]
+  },
+  {
+    "word": "expand",
+    "pron": "イクスパンド",
+    "pos": "動詞",
+    "core": "外へ広がる",
+    "meanings": [
+      "広がる",
+      "拡大する",
+      "発展する"
+    ],
+    "example": "The company expanded quickly.",
+    "jp": "その会社は急速に拡大した。",
+    "family": [
+      "expansion 拡大",
+      "expansive 広々とした"
+    ],
+    "nuance": "extendは伸ばす、expandは面や規模が広がる。",
+    "quiz_answers": [
+      "その会社は急速に拡大した。",
+      "その会社は急速に拡大した"
+    ]
+  },
+  {
+    "word": "explosion",
+    "pron": "イクスプロウジョン",
+    "pos": "名詞",
+    "core": "内側の力が外へ破裂する",
+    "meanings": [
+      "爆発"
+    ],
+    "example": "The explosion damaged the building.",
+    "jp": "爆発で建物が損傷した。",
+    "family": [
+      "explode 爆発する",
+      "explosive 爆発性の"
+    ],
+    "nuance": "急増にも使う。population explosionなど。",
+    "quiz_answers": [
+      "爆発で建物が損傷した。",
+      "爆発で建物が損傷した"
+    ]
+  },
+  {
+    "word": "fold",
+    "pron": "フォウルド",
+    "pos": "動詞・名詞",
+    "core": "曲げて重ねる",
+    "meanings": [
+      "折る",
+      "たたむ",
+      "折り目"
+    ],
+    "example": "Fold the paper in half.",
+    "jp": "紙を半分に折りなさい。",
+    "family": [
+      "folder フォルダー",
+      "unfold 広げる"
+    ],
+    "nuance": "unfoldは紙を広げるだけでなく、物語が展開する意味もある。",
+    "quiz_answers": [
+      "紙を半分に折りなさい。",
+      "紙を半分に折りなさい"
+    ]
+  },
+  {
+    "word": "for fear of",
+    "pron": "フォー フィア オヴ",
+    "pos": "熟語",
+    "core": "〜を恐れて避ける",
+    "meanings": [
+      "〜を恐れて"
+    ],
+    "example": "He stayed silent for fear of failure.",
+    "jp": "彼は失敗を恐れて黙っていた。",
+    "family": [],
+    "nuance": "because he fearedに近い。",
+    "quiz_answers": [
+      "彼は失敗を恐れて黙っていた。",
+      "彼は失敗を恐れて黙っていた"
+    ]
+  },
+  {
+    "word": "fortune",
+    "pron": "フォーチュン",
+    "pos": "名詞",
+    "core": "巡ってくる運命・大きな財産",
+    "meanings": [
+      "運",
+      "幸運",
+      "財産"
+    ],
+    "example": "He made a fortune.",
+    "jp": "彼は財産を築いた。",
+    "family": [
+      "fortunate 幸運な",
+      "unfortunate 不運な"
+    ],
+    "nuance": "luckは運、fortuneは運命・財産まで広い。",
+    "quiz_answers": [
+      "彼は財産を築いた。",
+      "彼は財産を築いた"
+    ]
+  },
+  {
+    "word": "generate",
+    "pron": "ジェネレイト",
+    "pos": "動詞",
+    "core": "中から生み出す",
+    "meanings": [
+      "生み出す",
+      "発生させる"
+    ],
+    "example": "Wind can generate electricity.",
+    "jp": "風は電気を生み出せる。",
+    "family": [
+      "generation 世代・発生",
+      "generator 発電機"
+    ],
+    "nuance": "makeより、仕組みや原因から発生する感じ。",
+    "quiz_answers": [
+      "風は電気を生み出せる。",
+      "風は電気を生み出せる"
+    ]
+  },
+  {
+    "word": "grateful",
+    "pron": "グレイトフル",
+    "pos": "形容詞",
+    "core": "ありがたさを感じている",
+    "meanings": [
+      "感謝している"
+    ],
+    "example": "I am grateful for your help.",
+    "jp": "あなたの助けに感謝しています。",
+    "family": [
+      "gratitude 感謝"
+    ],
+    "nuance": "thankfulに近い。gratefulは心からありがたい感じ。",
+    "quiz_answers": [
+      "あなたの助けに感謝しています。",
+      "あなたの助けに感謝しています"
+    ]
+  },
+  {
+    "word": "hastily",
+    "pron": "ヘイスティリー",
+    "pos": "副詞",
+    "core": "急ぎすぎて雑に",
+    "meanings": [
+      "急いで",
+      "あわてて"
+    ],
+    "example": "He hastily left the room.",
+    "jp": "彼はあわてて部屋を出た。",
+    "family": [
+      "haste 急ぐこと",
+      "hasty 急な・軽率な"
+    ],
+    "nuance": "quicklyより雑・軽率な感じが出る。",
+    "quiz_answers": [
+      "彼はあわてて部屋を出た。",
+      "彼はあわてて部屋を出た"
+    ]
+  },
+  {
+    "word": "hesitate",
+    "pron": "ヘジテイト",
+    "pos": "動詞",
+    "core": "進む前に一瞬止まる",
+    "meanings": [
+      "ためらう"
+    ],
+    "example": "Don’t hesitate to ask me.",
+    "jp": "遠慮せず私に聞いて。",
+    "family": [
+      "hesitation ためらい",
+      "hesitant ためらいがちな"
+    ],
+    "nuance": "迷いや不安で動きが止まる感じ。",
+    "quiz_answers": [
+      "遠慮せず私に聞いて。",
+      "遠慮せず私に聞いて"
+    ]
+  },
+  {
+    "word": "hind",
+    "pron": "ハインド",
+    "pos": "形容詞",
+    "core": "後ろ側の",
+    "meanings": [
+      "後ろの",
+      "後部の"
+    ],
+    "example": "The dog stood on its hind legs.",
+    "jp": "犬は後ろ足で立った。",
+    "family": [
+      "behind 後ろに"
+    ],
+    "nuance": "動物の後ろ足でよく出る。",
+    "quiz_answers": [
+      "犬は後ろ足で立った。",
+      "犬は後ろ足で立った"
+    ]
+  },
+  {
+    "word": "identify",
+    "pron": "アイデンティファイ",
+    "pos": "動詞",
+    "core": "これだと特定する",
+    "meanings": [
+      "特定する",
+      "識別する",
+      "同一視する"
+    ],
+    "example": "The police identified the thief.",
+    "jp": "警察は泥棒を特定した。",
+    "family": [
+      "identity 身元・同一性",
+      "identification 身分証明"
+    ],
+    "nuance": "findより「正体を見分ける」感じ。",
+    "quiz_answers": [
+      "警察は泥棒を特定した。",
+      "警察は泥棒を特定した"
+    ]
+  },
+  {
+    "word": "ignorance",
+    "pron": "イグノランス",
+    "pos": "名詞",
+    "core": "知らない状態",
+    "meanings": [
+      "無知"
+    ],
+    "example": "Ignorance can be dangerous.",
+    "jp": "無知は危険になりうる。",
+    "family": [
+      "ignore 無視する",
+      "ignorant 無知な"
+    ],
+    "nuance": "ignoreは無視する、ignoranceは知らない状態。",
+    "quiz_answers": [
+      "無知は危険になりうる。",
+      "無知は危険になりうる"
+    ]
+  },
+  {
+    "word": "in disbelief",
+    "pron": "イン ディスビリーフ",
+    "pos": "熟語",
+    "core": "信じられない気持ちの中で",
+    "meanings": [
+      "信じられないという様子で"
+    ],
+    "example": "He stared at me in disbelief.",
+    "jp": "彼は信じられない様子で私を見つめた。",
+    "family": [
+      "belief 信念",
+      "disbelief 不信"
+    ],
+    "nuance": "surpriseより「信じられない」が中心。",
+    "quiz_answers": [
+      "彼は信じられない様子で私を見つめた。",
+      "彼は信じられない様子で私を見つめた"
+    ]
+  },
+  {
+    "word": "inferior",
+    "pron": "インフィアリア",
+    "pos": "形容詞",
+    "core": "下の位置・劣った側にある",
+    "meanings": [
+      "劣った",
+      "下位の"
+    ],
+    "example": "This product is inferior to that one.",
+    "jp": "この製品はあれより劣っている。",
+    "family": [
+      "inferiority 劣等感",
+      "superior 優れた"
+    ],
+    "nuance": "toを使う。inferior thanではない。",
+    "quiz_answers": [
+      "この製品はあれより劣っている。",
+      "この製品はあれより劣っている"
+    ]
+  },
+  {
+    "word": "innocent",
+    "pron": "イノセント",
+    "pos": "形容詞",
+    "core": "罪や汚れがない",
+    "meanings": [
+      "無実の",
+      "無邪気な"
+    ],
+    "example": "He said he was innocent.",
+    "jp": "彼は自分は無実だと言った。",
+    "family": [
+      "innocence 無実・無邪気"
+    ],
+    "nuance": "legalでは無実、性格では無邪気。",
+    "quiz_answers": [
+      "彼は自分は無実だと言った。",
+      "彼は自分は無実だと言った"
+    ]
+  },
+  {
+    "word": "insist",
+    "pron": "インシスト",
+    "pos": "動詞",
+    "core": "譲らず言い張る",
+    "meanings": [
+      "強く主張する",
+      "言い張る"
+    ],
+    "example": "She insisted on going alone.",
+    "jp": "彼女は一人で行くと言い張った。",
+    "family": [
+      "insistence 主張",
+      "insistent しつこく主張する"
+    ],
+    "nuance": "sayより強い。on doingと相性がいい。",
+    "quiz_answers": [
+      "彼女は一人で行くと言い張った。",
+      "彼女は一人で行くと言い張った"
+    ]
+  },
+  {
+    "word": "intent",
+    "pron": "インテント",
+    "pos": "名詞・形容詞",
+    "core": "心の矢印が一点に向いている",
+    "meanings": [
+      "意図",
+      "目的",
+      "集中した"
+    ],
+    "example": "Her intent was clear.",
+    "jp": "彼女の意図は明らかだった。",
+    "family": [
+      "intention 意図",
+      "be intent on 〜に集中している"
+    ],
+    "nuance": "intentionは意図そのもの、intentは強い集中の意味も。",
+    "quiz_answers": [
+      "彼女の意図は明らかだった。",
+      "彼女の意図は明らかだった"
+    ]
+  },
+  {
+    "word": "interact",
+    "pron": "インタラクト",
+    "pos": "動詞",
+    "core": "互いに作用し合う",
+    "meanings": [
+      "交流する",
+      "相互作用する"
+    ],
+    "example": "Students interact with each other.",
+    "jp": "生徒たちは互いに交流する。",
+    "family": [
+      "interaction 相互作用",
+      "interactive 双方向の"
+    ],
+    "nuance": "communicateより双方向の作用が強い。",
+    "quiz_answers": [
+      "生徒たちは互いに交流する。",
+      "生徒たちは互いに交流する"
+    ]
+  },
+  {
+    "word": "internal",
+    "pron": "インターナル",
+    "pos": "形容詞",
+    "core": "内側にある",
+    "meanings": [
+      "内部の",
+      "体内の"
+    ],
+    "example": "The machine has an internal problem.",
+    "jp": "その機械には内部の問題がある。",
+    "family": [
+      "inside 内側",
+      "external 外部の"
+    ],
+    "nuance": "externalの反対。",
+    "quiz_answers": [
+      "その機械には内部の問題がある。",
+      "その機械には内部の問題がある"
+    ]
+  },
+  {
+    "word": "interrupt",
+    "pron": "インタラプト",
+    "pos": "動詞",
+    "core": "流れを途中で切る",
+    "meanings": [
+      "遮る",
+      "中断する"
+    ],
+    "example": "Don’t interrupt me.",
+    "jp": "私の話を遮らないで。",
+    "family": [
+      "interruption 中断"
+    ],
+    "nuance": "disturbは邪魔全般、interruptは会話・作業・流れを途中で切る。",
+    "quiz_answers": [
+      "私の話を遮らないで。",
+      "私の話を遮らないで"
+    ]
+  },
+  {
+    "word": "intimate",
+    "pron": "インティメット",
+    "pos": "形容詞",
+    "core": "距離がとても近く深い",
+    "meanings": [
+      "親密な",
+      "私的な"
+    ],
+    "example": "They are intimate friends.",
+    "jp": "彼らは親しい友人だ。",
+    "family": [
+      "intimacy 親密さ"
+    ],
+    "nuance": "closeより深く個人的。",
+    "quiz_answers": [
+      "彼らは親しい友人だ。",
+      "彼らは親しい友人だ"
+    ]
+  },
+  {
+    "word": "invaluable",
+    "pron": "インヴァリュアブル",
+    "pos": "形容詞",
+    "core": "値段をつけられないほど価値がある",
+    "meanings": [
+      "非常に貴重な"
+    ],
+    "example": "Her advice was invaluable.",
+    "jp": "彼女の助言は非常に貴重だった。",
+    "family": [
+      "valuable 価値のある",
+      "value 価値"
+    ],
+    "nuance": "in-があるのに「無価値」ではないので注意。",
+    "quiz_answers": [
+      "彼女の助言は非常に貴重だった。",
+      "彼女の助言は非常に貴重だった"
+    ]
+  },
+  {
+    "word": "investigate",
+    "pron": "インヴェスティゲイト",
+    "pos": "動詞",
+    "core": "中まで入り込んで調べる",
+    "meanings": [
+      "調査する",
+      "捜査する"
+    ],
+    "example": "They investigated the accident.",
+    "jp": "彼らはその事故を調査した。",
+    "family": [
+      "investigation 調査",
+      "investigator 調査員"
+    ],
+    "nuance": "researchより事件や原因を調べる感じが強い。",
+    "quiz_answers": [
+      "彼らはその事故を調査した。",
+      "彼らはその事故を調査した"
+    ]
+  },
+  {
+    "word": "irresponsible",
+    "pron": "イリスポンシブル",
+    "pos": "形容詞",
+    "core": "責任を持たない",
+    "meanings": [
+      "無責任な"
+    ],
+    "example": "It was irresponsible of him to leave.",
+    "jp": "彼が去ったのは無責任だった。",
+    "family": [
+      "responsible 責任がある",
+      "responsibility 責任"
+    ],
+    "nuance": "ir-は否定。responsibleの逆。",
+    "quiz_answers": [
+      "彼が去ったのは無責任だった。",
+      "彼が去ったのは無責任だった"
+    ]
+  },
+  {
+    "word": "lessen",
+    "pron": "レスン",
+    "pos": "動詞",
+    "core": "少ない状態にする",
+    "meanings": [
+      "減らす",
+      "和らげる"
+    ],
+    "example": "This medicine lessens pain.",
+    "jp": "この薬は痛みを和らげる。",
+    "family": [
+      "less 少ない",
+      "lessening 減少"
+    ],
+    "nuance": "reduceより少し柔らかく、程度を軽くする感じ。",
+    "quiz_answers": [
+      "この薬は痛みを和らげる。",
+      "この薬は痛みを和らげる"
+    ]
+  },
+  {
+    "word": "lift",
+    "pron": "リフト",
+    "pos": "動詞・名詞",
+    "core": "上へ持ち上げる",
+    "meanings": [
+      "持ち上げる",
+      "高める",
+      "解除する"
+    ],
+    "example": "The government lifted the ban.",
+    "jp": "政府はその禁止令を解除した。",
+    "family": [
+      "lifting 持ち上げ"
+    ],
+    "nuance": "banをliftする＝禁止を上へ取り払うイメージ。",
+    "quiz_answers": [
+      "政府はその禁止令を解除した。",
+      "政府はその禁止令を解除した"
+    ]
+  },
+  {
+    "word": "likewise",
+    "pron": "ライクワイズ",
+    "pos": "副詞",
+    "core": "同じ方向・同じように",
+    "meanings": [
+      "同様に",
+      "同じく"
+    ],
+    "example": "She was tired, and I was likewise tired.",
+    "jp": "彼女は疲れていて、私も同様に疲れていた。",
+    "family": [],
+    "nuance": "similarlyに近い。やや硬め。",
+    "quiz_answers": [
+      "彼女は疲れていて、私も同様に疲れていた。",
+      "彼女は疲れていて、私も同様に疲れていた"
+    ]
+  },
+  {
+    "word": "linguistic",
+    "pron": "リングウィスティック",
+    "pos": "形容詞",
+    "core": "言語に関する",
+    "meanings": [
+      "言語の",
+      "言語学の"
+    ],
+    "example": "Children develop linguistic skills quickly.",
+    "jp": "子どもは言語能力をすぐ発達させる。",
+    "family": [
+      "language 言語",
+      "linguistics 言語学"
+    ],
+    "nuance": "languageより学問・分析寄り。",
+    "quiz_answers": [
+      "子どもは言語能力をすぐ発達させる。",
+      "子どもは言語能力をすぐ発達させる"
+    ]
+  },
+  {
+    "word": "live on",
+    "pron": "リヴ オン",
+    "pos": "熟語",
+    "core": "それを頼りに生きる・存在し続ける",
+    "meanings": [
+      "〜で生活する",
+      "生き続ける"
+    ],
+    "example": "They live on rice and fish.",
+    "jp": "彼らは米と魚を食べて暮らしている。",
+    "family": [],
+    "nuance": "live inは場所、live onは食料・収入などの支え。",
+    "quiz_answers": [
+      "彼らは米と魚を食べて暮らしている。",
+      "彼らは米と魚を食べて暮らしている"
+    ]
+  },
+  {
+    "word": "machinery",
+    "pron": "マシーナリー",
+    "pos": "名詞",
+    "core": "機械がまとまった装置全体",
+    "meanings": [
+      "機械類",
+      "機構"
+    ],
+    "example": "The factory uses heavy machinery.",
+    "jp": "その工場は重機を使っている。",
+    "family": [
+      "machine 機械"
+    ],
+    "nuance": "machineは一台、machineryは集合的。",
+    "quiz_answers": [
+      "その工場は重機を使っている。",
+      "その工場は重機を使っている"
+    ]
+  },
+  {
+    "word": "make up for",
+    "pron": "メイク アップ フォー",
+    "pos": "熟語",
+    "core": "足りない分を埋め合わせる",
+    "meanings": [
+      "埋め合わせる"
+    ],
+    "example": "I will make up for the lost time.",
+    "jp": "失った時間を埋め合わせる。",
+    "family": [],
+    "nuance": "compensate forに近い。",
+    "quiz_answers": [
+      "失った時間を埋め合わせる。",
+      "失った時間を埋め合わせる"
+    ]
+  },
+  {
+    "word": "mammal",
+    "pron": "ママル",
+    "pos": "名詞",
+    "core": "母乳で子を育てる動物",
+    "meanings": [
+      "哺乳類"
+    ],
+    "example": "Whales are mammals.",
+    "jp": "クジラは哺乳類だ。",
+    "family": [
+      "mammalian 哺乳類の"
+    ],
+    "nuance": "生物分類の単語。",
+    "quiz_answers": [
+      "クジラは哺乳類だ。",
+      "クジラは哺乳類だ"
+    ]
+  },
+  {
+    "word": "maneuver",
+    "pron": "マヌーヴァー",
+    "pos": "名詞・動詞",
+    "core": "うまく位置を動かす",
+    "meanings": [
+      "巧みに動かす",
+      "作戦行動"
+    ],
+    "example": "The driver maneuvered the car carefully.",
+    "jp": "運転手は車を慎重に操作した。",
+    "family": [
+      "maneuvering 操作・駆け引き"
+    ],
+    "nuance": "物理的な操作にも、政治的な駆け引きにも使う。",
+    "quiz_answers": [
+      "運転手は車を慎重に操作した。",
+      "運転手は車を慎重に操作した"
+    ]
+  },
+  {
+    "word": "nap",
+    "pron": "ナップ",
+    "pos": "名詞・動詞",
+    "core": "短く眠る",
+    "meanings": [
+      "昼寝",
+      "うたた寝する"
+    ],
+    "example": "I took a short nap.",
+    "jp": "私は短い昼寝をした。",
+    "family": [],
+    "nuance": "sleepより短い。",
+    "quiz_answers": [
+      "私は短い昼寝をした。",
+      "私は短い昼寝をした"
+    ]
+  },
+  {
+    "word": "neglect",
+    "pron": "ネグレクト",
+    "pos": "動詞・名詞",
+    "core": "気にかけるべきものを放置する",
+    "meanings": [
+      "怠る",
+      "放置する",
+      "無視"
+    ],
+    "example": "He neglected his duties.",
+    "jp": "彼は義務を怠った。",
+    "family": [
+      "neglectful 怠慢な"
+    ],
+    "nuance": "ignoreは意図的に無視、neglectは世話や義務を怠る。",
+    "quiz_answers": [
+      "彼は義務を怠った。",
+      "彼は義務を怠った"
+    ]
+  },
+  {
+    "word": "obey",
+    "pron": "オウベイ",
+    "pos": "動詞",
+    "core": "命令やルールの下に従う",
+    "meanings": [
+      "従う",
+      "守る"
+    ],
+    "example": "We must obey the rules.",
+    "jp": "私たちはルールに従わなければならない。",
+    "family": [
+      "obedience 服従",
+      "obedient 従順な"
+    ],
+    "nuance": "followよりも命令・規則に従う感が強い。",
+    "quiz_answers": [
+      "私たちはルールに従わなければならない。",
+      "私たちはルールに従わなければならない"
+    ]
+  },
+  {
+    "word": "obtain",
+    "pron": "オブテイン",
+    "pos": "動詞",
+    "core": "努力して手に入れる",
+    "meanings": [
+      "得る",
+      "入手する"
+    ],
+    "example": "I obtained permission.",
+    "jp": "私は許可を得た。",
+    "family": [
+      "obtainable 入手可能な"
+    ],
+    "nuance": "getより硬い。手続きや努力で得る感じ。",
+    "quiz_answers": [
+      "私は許可を得た。",
+      "私は許可を得た"
+    ]
+  },
+  {
+    "word": "on behalf of",
+    "pron": "オン ビハーフ オヴ",
+    "pos": "熟語",
+    "core": "誰かの側に立って代わりに",
+    "meanings": [
+      "〜を代表して",
+      "〜のために"
+    ],
+    "example": "I spoke on behalf of the class.",
+    "jp": "私はクラスを代表して話した。",
+    "family": [],
+    "nuance": "instead ofより公的・代表感。",
+    "quiz_answers": [
+      "私はクラスを代表して話した。",
+      "私はクラスを代表して話した"
+    ]
+  },
+  {
+    "word": "organ",
+    "pron": "オーガン",
+    "pos": "名詞",
+    "core": "体内で役目を持つ部分",
+    "meanings": [
+      "臓器",
+      "器官"
+    ],
+    "example": "The heart is an important organ.",
+    "jp": "心臓は重要な臓器だ。",
+    "family": [
+      "organic 有機の",
+      "organism 生物"
+    ],
+    "nuance": "organizationと語源的に「組み立てられたもの」の感じが近い。",
+    "quiz_answers": [
+      "心臓は重要な臓器だ。",
+      "心臓は重要な臓器だ"
+    ]
+  },
+  {
+    "word": "otherwise",
+    "pron": "アザーワイズ",
+    "pos": "副詞",
+    "core": "そうでなければ・別のやり方で",
+    "meanings": [
+      "さもなければ",
+      "別の点では"
+    ],
+    "example": "Hurry up, otherwise you’ll be late.",
+    "jp": "急ぎなさい、さもないと遅れるよ。",
+    "family": [],
+    "nuance": "文をつなぐ接続副詞として頻出。",
+    "quiz_answers": [
+      "急ぎなさい、さもないと遅れるよ。",
+      "急ぎなさい、さもないと遅れるよ"
+    ]
+  },
+  {
+    "word": "phenomenon",
+    "pron": "フェノメノン",
+    "pos": "名詞",
+    "core": "目の前に現れて観察できる出来事",
+    "meanings": [
+      "現象"
+    ],
+    "example": "Auroras are a natural phenomenon.",
+    "jp": "オーロラは自然現象だ。",
+    "family": [
+      "phenomena 複数形"
+    ],
+    "nuance": "複数形phenomenaに注意。",
+    "quiz_answers": [
+      "オーロラは自然現象だ。",
+      "オーロラは自然現象だ"
+    ]
+  },
+  {
+    "word": "pour",
+    "pron": "ポー",
+    "pos": "動詞",
+    "core": "液体が流れ出るように注ぐ",
+    "meanings": [
+      "注ぐ",
+      "降り注ぐ"
+    ],
+    "example": "She poured tea into a cup.",
+    "jp": "彼女はカップに紅茶を注いだ。",
+    "family": [
+      "pouring rain 土砂降り"
+    ],
+    "nuance": "spillはこぼす、pourは意図的に注ぐ。",
+    "quiz_answers": [
+      "彼女はカップに紅茶を注いだ。",
+      "彼女はカップに紅茶を注いだ"
+    ]
+  },
+  {
+    "word": "poverty",
+    "pron": "ポヴァティ",
+    "pos": "名詞",
+    "core": "必要なものが足りない貧しさ",
+    "meanings": [
+      "貧困",
+      "貧しさ"
+    ],
+    "example": "Many people live in poverty.",
+    "jp": "多くの人々が貧困の中で暮らしている。",
+    "family": [
+      "poor 貧しい"
+    ],
+    "nuance": "poorの名詞形に近い。",
+    "quiz_answers": [
+      "多くの人々が貧困の中で暮らしている。",
+      "多くの人々が貧困の中で暮らしている"
+    ]
+  },
+  {
+    "word": "previous",
+    "pron": "プリーvious",
+    "pos": "形容詞",
+    "core": "今より前にある",
+    "meanings": [
+      "前の",
+      "以前の"
+    ],
+    "example": "I read the previous chapter.",
+    "jp": "私は前の章を読んだ。",
+    "family": [
+      "previously 以前に"
+    ],
+    "nuance": "beforeは副詞・前置詞にもなる。previousは名詞の前で使いやすい。",
+    "quiz_answers": [
+      "私は前の章を読んだ。",
+      "私は前の章を読んだ"
+    ]
+  },
+  {
+    "word": "process",
+    "pron": "プロセス",
+    "pos": "名詞・動詞",
+    "core": "段階を踏んで進む流れ",
+    "meanings": [
+      "過程",
+      "処理する"
+    ],
+    "example": "Learning is a long process.",
+    "jp": "学習は長い過程だ。",
+    "family": [
+      "processing 処理",
+      "processor 処理装置"
+    ],
+    "nuance": "結果よりも、そこへ至る流れに注目。",
+    "quiz_answers": [
+      "学習は長い過程だ。",
+      "学習は長い過程だ"
+    ]
+  },
+  {
+    "word": "prohibit",
+    "pron": "プロヒビット",
+    "pos": "動詞",
+    "core": "上から禁止する",
+    "meanings": [
+      "禁止する"
+    ],
+    "example": "Smoking is prohibited here.",
+    "jp": "ここでは喫煙は禁止されている。",
+    "family": [
+      "prohibition 禁止",
+      "prohibited 禁止された"
+    ],
+    "nuance": "banに近いが、規則で禁じる硬い語。",
+    "quiz_answers": [
+      "ここでは喫煙は禁止されている。",
+      "ここでは喫煙は禁止されている"
+    ]
+  },
+  {
+    "word": "proportion",
+    "pron": "プロポーション",
+    "pos": "名詞",
+    "core": "全体の中での割合・つり合い",
+    "meanings": [
+      "割合",
+      "比率",
+      "つり合い"
+    ],
+    "example": "A large proportion of students agreed.",
+    "jp": "かなりの割合の生徒が賛成した。",
+    "family": [
+      "proportional 比例した"
+    ],
+    "nuance": "ratioは数字の比、proportionは全体に占める割合。",
+    "quiz_answers": [
+      "かなりの割合の生徒が賛成した。",
+      "かなりの割合の生徒が賛成した"
+    ]
+  },
+  {
+    "word": "prove",
+    "pron": "プルーヴ",
+    "pos": "動詞",
+    "core": "証拠で本当だと示す",
+    "meanings": [
+      "証明する",
+      "〜だと判明する"
+    ],
+    "example": "He proved his idea was right.",
+    "jp": "彼は自分の考えが正しいと証明した。",
+    "family": [
+      "proof 証拠",
+      "proven 証明された"
+    ],
+    "nuance": "showより証拠で固める感じ。",
+    "quiz_answers": [
+      "彼は自分の考えが正しいと証明した。",
+      "彼は自分の考えが正しいと証明した"
+    ]
+  },
+  {
+    "word": "proverb",
+    "pron": "プロヴァーブ",
+    "pos": "名詞",
+    "core": "昔から伝わる短い知恵の言葉",
+    "meanings": [
+      "ことわざ"
+    ],
+    "example": "My grandmother often uses proverbs.",
+    "jp": "祖母はよくことわざを使う。",
+    "family": [
+      "proverbial ことわざの"
+    ],
+    "nuance": "sayingに近いが、教訓性が強い。",
+    "quiz_answers": [
+      "祖母はよくことわざを使う。",
+      "祖母はよくことわざを使う"
+    ]
+  },
+  {
+    "word": "put away",
+    "pron": "プット アウェイ",
+    "pos": "熟語",
+    "core": "使い終わったものを離れた場所へしまう",
+    "meanings": [
+      "片付ける",
+      "しまう"
+    ],
+    "example": "Put away your books.",
+    "jp": "本を片付けなさい。",
+    "family": [],
+    "nuance": "put asideは脇に置く、put awayは収納する。",
+    "quiz_answers": [
+      "本を片付けなさい。",
+      "本を片付けなさい"
+    ]
+  },
+  {
+    "word": "put up with",
+    "pron": "プット アップ ウィズ",
+    "pos": "熟語",
+    "core": "嫌だけど持ちこたえて受け入れる",
+    "meanings": [
+      "我慢する"
+    ],
+    "example": "I can’t put up with the noise.",
+    "jp": "その騒音には我慢できない。",
+    "family": [],
+    "nuance": "tolerateより口語的。",
+    "quiz_answers": [
+      "その騒音には我慢できない。",
+      "その騒音には我慢できない"
+    ]
+  },
+  {
+    "word": "queer",
+    "pron": "クィア",
+    "pos": "形容詞・名詞",
+    "core": "普通と違って奇妙な／性的少数者の自称語",
+    "meanings": [
+      "奇妙な",
+      "クィア"
+    ],
+    "example": "There was a queer smell in the room.",
+    "jp": "部屋に奇妙なにおいがあった。",
+    "family": [],
+    "nuance": "古い文では「奇妙な」。現代ではLGBTQ+文脈の語でもある。扱い注意。",
+    "quiz_answers": [
+      "部屋に奇妙なにおいがあった。",
+      "部屋に奇妙なにおいがあった"
+    ]
+  },
+  {
+    "word": "rage",
+    "pron": "レイジ",
+    "pos": "名詞・動詞",
+    "core": "爆発するような激しい怒り",
+    "meanings": [
+      "激怒",
+      "荒れ狂う"
+    ],
+    "example": "He shouted in rage.",
+    "jp": "彼は激怒して叫んだ。",
+    "family": [
+      "outrage 激怒"
+    ],
+    "nuance": "angerより爆発的。",
+    "quiz_answers": [
+      "彼は激怒して叫んだ。",
+      "彼は激怒して叫んだ"
+    ]
+  },
+  {
+    "word": "rate",
+    "pron": "レイト",
+    "pos": "名詞・動詞",
+    "core": "一定の基準で測った割合・評価",
+    "meanings": [
+      "率",
+      "料金",
+      "評価する"
+    ],
+    "example": "The birth rate is falling.",
+    "jp": "出生率は下がっている。",
+    "family": [
+      "rating 評価",
+      "at a rate of 〜の割合で"
+    ],
+    "nuance": "ratioは比、rateは変化・発生の割合。",
+    "quiz_answers": [
+      "出生率は下がっている。",
+      "出生率は下がっている"
+    ]
+  },
+  {
+    "word": "react",
+    "pron": "リアクト",
+    "pos": "動詞",
+    "core": "受けたものに反応して動く",
+    "meanings": [
+      "反応する"
+    ],
+    "example": "How did she react?",
+    "jp": "彼女はどう反応した？",
+    "family": [
+      "reaction 反応",
+      "reactive 反応しやすい"
+    ],
+    "nuance": "actが行動、reactは何かを受けてから行動。",
+    "quiz_answers": [
+      "彼女はどう反応した？",
+      "彼女はどう反応した？"
+    ]
+  },
+  {
+    "word": "rear",
+    "pron": "リア",
+    "pos": "名詞・形容詞・動詞",
+    "core": "後ろ側・後ろから立ち上がる",
+    "meanings": [
+      "後部",
+      "後ろの",
+      "育てる"
+    ],
+    "example": "The entrance is at the rear.",
+    "jp": "入口は後ろにある。",
+    "family": [
+      "rear wheel 後輪"
+    ],
+    "nuance": "raiseに近く、子どもや動物を育てる意味もある。",
+    "quiz_answers": [
+      "入口は後ろにある。",
+      "入口は後ろにある"
+    ]
+  },
+  {
+    "word": "regard",
+    "pron": "リガード",
+    "pos": "動詞・名詞",
+    "core": "視線を向ける",
+    "meanings": [
+      "〜とみなす",
+      "考える",
+      "尊敬・配慮"
+    ],
+    "example": "I regard him as a friend.",
+    "jp": "私は彼を友人とみなしている。",
+    "family": [
+      "regarding 〜に関して",
+      "with regard to 〜に関して"
+    ],
+    "nuance": "considerに近いが「どう見るか」が核。regard A as Bが頻出。",
+    "quiz_answers": [
+      "私は彼を友人とみなしている。",
+      "私は彼を友人とみなしている"
+    ]
+  },
+  {
+    "word": "register",
+    "pron": "レジスター",
+    "pos": "動詞・名詞",
+    "core": "記録の中に入れる",
+    "meanings": [
+      "登録する",
+      "記録する",
+      "登録簿"
+    ],
+    "example": "I registered for the event.",
+    "jp": "私はそのイベントに登録した。",
+    "family": [
+      "registration 登録",
+      "registered 登録済みの"
+    ],
+    "nuance": "sign upより少し正式。",
+    "quiz_answers": [
+      "私はそのイベントに登録した。",
+      "私はそのイベントに登録した"
+    ]
+  },
+  {
+    "word": "reliable",
+    "pron": "リライアブル",
+    "pos": "形容詞",
+    "core": "頼っても崩れない",
+    "meanings": [
+      "信頼できる"
+    ],
+    "example": "This information is reliable.",
+    "jp": "この情報は信頼できる。",
+    "family": [
+      "rely on 頼る",
+      "reliability 信頼性"
+    ],
+    "nuance": "trustworthyに近い。機械や情報にも使う。",
+    "quiz_answers": [
+      "この情報は信頼できる。",
+      "この情報は信頼できる"
+    ]
+  },
+  {
+    "word": "relieve",
+    "pron": "リリーヴ",
+    "pos": "動詞",
+    "core": "重さや苦しさを取り除く",
+    "meanings": [
+      "和らげる",
+      "安心させる",
+      "解放する"
+    ],
+    "example": "The medicine relieved the pain.",
+    "jp": "その薬は痛みを和らげた。",
+    "family": [
+      "relief 安心・軽減",
+      "relieved ほっとした"
+    ],
+    "nuance": "痛み・不安・負担が軽くなる感じ。",
+    "quiz_answers": [
+      "その薬は痛みを和らげた。",
+      "その薬は痛みを和らげた"
+    ]
+  },
+  {
+    "word": "resentfully",
+    "pron": "リゼントフリー",
+    "pos": "副詞",
+    "core": "不満や恨みをこめて",
+    "meanings": [
+      "腹立たしげに",
+      "恨めしそうに"
+    ],
+    "example": "She looked at him resentfully.",
+    "jp": "彼女は彼を恨めしそうに見た。",
+    "family": [
+      "resent 恨む",
+      "resentment 恨み"
+    ],
+    "nuance": "angrilyより、長く残る不満。",
+    "quiz_answers": [
+      "彼女は彼を恨めしそうに見た。",
+      "彼女は彼を恨めしそうに見た"
+    ]
+  },
+  {
+    "word": "resolve",
+    "pron": "リゾルヴ",
+    "pos": "動詞・名詞",
+    "core": "バラバラなものを解いて決める",
+    "meanings": [
+      "解決する",
+      "決心する",
+      "決意"
+    ],
+    "example": "They resolved the problem.",
+    "jp": "彼らは問題を解決した。",
+    "family": [
+      "resolution 解決・決意",
+      "resolved 決意した"
+    ],
+    "nuance": "問題を解く→心を決める。",
+    "quiz_answers": [
+      "彼らは問題を解決した。",
+      "彼らは問題を解決した"
+    ]
+  },
+  {
+    "word": "reverse",
+    "pron": "リヴァース",
+    "pos": "動詞・形容詞・名詞",
+    "core": "向きを反対にひっくり返す",
+    "meanings": [
+      "逆にする",
+      "反対の",
+      "逆"
+    ],
+    "example": "Reverse the order.",
+    "jp": "順番を逆にしなさい。",
+    "family": [
+      "reversal 逆転",
+      "reversible 元に戻せる"
+    ],
+    "nuance": "oppositeは反対そのもの、reverseは向きや順序をひっくり返す。",
+    "quiz_answers": [
+      "順番を逆にしなさい。",
+      "順番を逆にしなさい"
+    ]
+  },
+  {
+    "word": "rob",
+    "pron": "ロブ",
+    "pos": "動詞",
+    "core": "人から力ずくで奪う",
+    "meanings": [
+      "奪う",
+      "強盗する"
+    ],
+    "example": "The man robbed a bank.",
+    "jp": "その男は銀行強盗をした。",
+    "family": [
+      "robber 強盗",
+      "robbery 強盗事件"
+    ],
+    "nuance": "stealは物を盗む、robは人・店・銀行から奪う。",
+    "quiz_answers": [
+      "その男は銀行強盗をした。",
+      "その男は銀行強盗をした"
+    ]
+  },
+  {
+    "word": "rubber",
+    "pron": "ラバー",
+    "pos": "名詞",
+    "core": "伸びて戻る素材",
+    "meanings": [
+      "ゴム",
+      "消しゴム"
+    ],
+    "example": "This ball is made of rubber.",
+    "jp": "このボールはゴムでできている。",
+    "family": [
+      "rub こする"
+    ],
+    "nuance": "英では消しゴム、米ではeraserが一般的。",
+    "quiz_answers": [
+      "このボールはゴムでできている。",
+      "このボールはゴムでできている"
+    ]
+  },
+  {
+    "word": "run out of",
+    "pron": "ラン アウト オヴ",
+    "pos": "熟語",
+    "core": "中身が外へ出きって空になる",
+    "meanings": [
+      "使い果たす",
+      "切らす"
+    ],
+    "example": "We ran out of water.",
+    "jp": "私たちは水を切らした。",
+    "family": [],
+    "nuance": "主語は人・集団。物が尽きるならWater ran out.も可。",
+    "quiz_answers": [
+      "私たちは水を切らした。",
+      "私たちは水を切らした"
+    ]
+  },
+  {
+    "word": "rush",
+    "pron": "ラッシュ",
+    "pos": "動詞・名詞",
+    "core": "勢いよく急ぐ",
+    "meanings": [
+      "急ぐ",
+      "突進する",
+      "殺到"
+    ],
+    "example": "I rushed to school.",
+    "jp": "私は急いで学校へ向かった。",
+    "family": [
+      "rush hour ラッシュアワー"
+    ],
+    "nuance": "hurryより勢い・焦りが強い。",
+    "quiz_answers": [
+      "私は急いで学校へ向かった。",
+      "私は急いで学校へ向かった"
+    ]
+  },
+  {
+    "word": "screw",
+    "pron": "スクルー",
+    "pos": "名詞・動詞",
+    "core": "ねじって固定するもの",
+    "meanings": [
+      "ねじ",
+      "ねじで留める"
+    ],
+    "example": "Tighten the screw.",
+    "jp": "ねじを締めなさい。",
+    "family": [
+      "screwdriver ドライバー"
+    ],
+    "nuance": "turnのねじる動きが核。",
+    "quiz_answers": [
+      "ねじを締めなさい。",
+      "ねじを締めなさい"
+    ]
+  },
+  {
+    "word": "seize",
+    "pron": "シーズ",
+    "pos": "動詞",
+    "core": "ガシッとつかむ",
+    "meanings": [
+      "つかむ",
+      "奪う",
+      "捕まえる"
+    ],
+    "example": "Seize the chance.",
+    "jp": "チャンスをつかめ。",
+    "family": [
+      "seizure 発作・押収"
+    ],
+    "nuance": "takeより強く突然つかむ。機会にも使える。",
+    "quiz_answers": [
+      "チャンスをつかめ。",
+      "チャンスをつかめ"
+    ]
+  },
+  {
+    "word": "separate",
+    "pron": "セパレイト",
+    "pos": "動詞・形容詞",
+    "core": "くっついたものを分ける",
+    "meanings": [
+      "分ける",
+      "別々の"
+    ],
+    "example": "Separate the eggs into two bowls.",
+    "jp": "卵を2つのボウルに分けなさい。",
+    "family": [
+      "separation 分離"
+    ],
+    "nuance": "divideは分割、separateは離す。",
+    "quiz_answers": [
+      "卵を2つのボウルに分けなさい。",
+      "卵を2つのボウルに分けなさい"
+    ]
+  },
+  {
+    "word": "shoelaces",
+    "pron": "シューレイシズ",
+    "pos": "名詞",
+    "core": "靴を結ぶひも",
+    "meanings": [
+      "靴ひも"
+    ],
+    "example": "Tie your shoelaces.",
+    "jp": "靴ひもを結びなさい。",
+    "family": [
+      "shoe 靴",
+      "lace ひも"
+    ],
+    "nuance": "通常複数形でよく使う。",
+    "quiz_answers": [
+      "靴ひもを結びなさい。",
+      "靴ひもを結びなさい"
+    ]
+  },
+  {
+    "word": "show off",
+    "pron": "ショウ オフ",
+    "pos": "熟語",
+    "core": "人に見せつける",
+    "meanings": [
+      "見せびらかす",
+      "自慢する"
+    ],
+    "example": "He showed off his new bike.",
+    "jp": "彼は新しい自転車を見せびらかした。",
+    "family": [],
+    "nuance": "showだけなら見せる、show offは自慢感。",
+    "quiz_answers": [
+      "彼は新しい自転車を見せびらかした。",
+      "彼は新しい自転車を見せびらかした"
+    ]
+  },
+  {
+    "word": "sink",
+    "pron": "シンク",
+    "pos": "動詞・名詞",
+    "core": "下へ沈む",
+    "meanings": [
+      "沈む",
+      "沈める",
+      "流し台"
+    ],
+    "example": "My heart sank.",
+    "jp": "私はがっかりした。",
+    "family": [
+      "sank 過去形",
+      "sunk 過去分詞"
+    ],
+    "nuance": "気分が沈む、太陽が沈むにも使える。",
+    "quiz_answers": [
+      "私はがっかりした。",
+      "私はがっかりした"
+    ]
+  },
+  {
+    "word": "slightly",
+    "pron": "スライトリー",
+    "pos": "副詞",
+    "core": "ほんの少しだけ",
+    "meanings": [
+      "わずかに",
+      "少し"
+    ],
+    "example": "The price is slightly higher.",
+    "jp": "価格はわずかに高い。",
+    "family": [
+      "slight わずかな"
+    ],
+    "nuance": "a littleより硬め。",
+    "quiz_answers": [
+      "価格はわずかに高い。",
+      "価格はわずかに高い"
+    ]
+  },
+  {
+    "word": "sort",
+    "pron": "ソート",
+    "pos": "動詞・名詞",
+    "core": "種類ごとに分ける",
+    "meanings": [
+      "分類する",
+      "種類"
+    ],
+    "example": "Sort the cards by color.",
+    "jp": "カードを色ごとに分けなさい。",
+    "family": [
+      "sort out 整理する・解決する"
+    ],
+    "nuance": "classifyより日常的に分ける感じ。",
+    "quiz_answers": [
+      "カードを色ごとに分けなさい。",
+      "カードを色ごとに分けなさい"
+    ]
+  },
+  {
+    "word": "specimen",
+    "pron": "スペシメン",
+    "pos": "名詞",
+    "core": "代表として取り出されたサンプル",
+    "meanings": [
+      "標本",
+      "見本"
+    ],
+    "example": "The scientist studied the specimen.",
+    "jp": "科学者はその標本を調べた。",
+    "family": [
+      "sample サンプル"
+    ],
+    "nuance": "sampleより研究・観察用の標本感。",
+    "quiz_answers": [
+      "科学者はその標本を調べた。",
+      "科学者はその標本を調べた"
+    ]
+  },
+  {
+    "word": "spill",
+    "pron": "スピル",
+    "pos": "動詞・名詞",
+    "core": "容器の外へこぼれる",
+    "meanings": [
+      "こぼす",
+      "こぼれる",
+      "漏らす"
+    ],
+    "example": "I spilled water.",
+    "jp": "私は水をこぼした。",
+    "family": [
+      "spill the beans 秘密を漏らす"
+    ],
+    "nuance": "液体だけでなく、秘密が漏れるにも使う。",
+    "quiz_answers": [
+      "私は水をこぼした。",
+      "私は水をこぼした"
+    ]
+  },
+  {
+    "word": "stabilize",
+    "pron": "ステイビライズ",
+    "pos": "動詞",
+    "core": "安定した状態にする",
+    "meanings": [
+      "安定させる",
+      "安定する"
+    ],
+    "example": "The medicine stabilized his condition.",
+    "jp": "薬が彼の容体を安定させた。",
+    "family": [
+      "stable 安定した",
+      "stability 安定"
+    ],
+    "nuance": "-izeは「〜にする」。stableにする。",
+    "quiz_answers": [
+      "薬が彼の容体を安定させた。",
+      "薬が彼の容体を安定させた"
+    ]
+  },
+  {
+    "word": "stare at",
+    "pron": "ステア アット",
+    "pos": "熟語",
+    "core": "じっと視線を固定する",
+    "meanings": [
+      "〜をじっと見る"
+    ],
+    "example": "She stared at the screen.",
+    "jp": "彼女は画面をじっと見た。",
+    "family": [
+      "stare 凝視する"
+    ],
+    "nuance": "lookより長く強い。",
+    "quiz_answers": [
+      "彼女は画面をじっと見た。",
+      "彼女は画面をじっと見た"
+    ]
+  },
+  {
+    "word": "stem",
+    "pron": "ステム",
+    "pos": "名詞・動詞",
+    "core": "植物の茎・中心から伸びる根元",
+    "meanings": [
+      "茎",
+      "語幹",
+      "由来する"
+    ],
+    "example": "This problem stems from poverty.",
+    "jp": "この問題は貧困に由来する。",
+    "family": [
+      "stem from 〜に由来する"
+    ],
+    "nuance": "茎→根元→原因・由来。",
+    "quiz_answers": [
+      "この問題は貧困に由来する。",
+      "この問題は貧困に由来する"
+    ]
+  },
+  {
+    "word": "stitch A together",
+    "pron": "スティッチ トゥゲザー",
+    "pos": "熟語",
+    "core": "バラバラの布を縫い合わせる",
+    "meanings": [
+      "縫い合わせる",
+      "つなぎ合わせる"
+    ],
+    "example": "She stitched the pieces together.",
+    "jp": "彼女はその破片をつなぎ合わせた。",
+    "family": [
+      "stitch 縫い目"
+    ],
+    "nuance": "情報や話を組み合わせる時にも使える。",
+    "quiz_answers": [
+      "彼女はその破片をつなぎ合わせた。",
+      "彼女はその破片をつなぎ合わせた"
+    ]
+  },
+  {
+    "word": "stream",
+    "pron": "ストリーム",
+    "pos": "名詞・動詞",
+    "core": "絶えず流れるもの",
+    "meanings": [
+      "小川",
+      "流れ",
+      "配信する"
+    ],
+    "example": "A stream runs through the forest.",
+    "jp": "森の中を小川が流れている。",
+    "family": [
+      "streaming 配信",
+      "stream of people 人の流れ"
+    ],
+    "nuance": "水の流れ→人・情報・映像の流れ。",
+    "quiz_answers": [
+      "森の中を小川が流れている。",
+      "森の中を小川が流れている"
+    ]
+  },
+  {
+    "word": "strengthen",
+    "pron": "ストレングスン",
+    "pos": "動詞",
+    "core": "強さを増やす",
+    "meanings": [
+      "強める",
+      "強化する"
+    ],
+    "example": "Exercise strengthens muscles.",
+    "jp": "運動は筋肉を強くする。",
+    "family": [
+      "strength 強さ",
+      "strong 強い"
+    ],
+    "nuance": "-enは「〜にする」。strongにする動き。",
+    "quiz_answers": [
+      "運動は筋肉を強くする。",
+      "運動は筋肉を強くする"
+    ]
+  },
+  {
+    "word": "struck",
+    "pron": "ストラック",
+    "pos": "動詞",
+    "core": "strikeの過去形・過去分詞",
+    "meanings": [
+      "打った",
+      "襲った",
+      "心に浮かんだ"
+    ],
+    "example": "A good idea struck me.",
+    "jp": "いい考えが私に浮かんだ。",
+    "family": [
+      "strike 打つ・襲う・思いつかせる"
+    ],
+    "nuance": "strikeは多義語。衝撃が当たるイメージ。",
+    "quiz_answers": [
+      "いい考えが私に浮かんだ。",
+      "いい考えが私に浮かんだ"
+    ]
+  },
+  {
+    "word": "struggle",
+    "pron": "ストラグル",
+    "pos": "動詞・名詞",
+    "core": "苦しみながらもがく",
+    "meanings": [
+      "苦闘する",
+      "奮闘する",
+      "苦闘"
+    ],
+    "example": "She struggled to breathe.",
+    "jp": "彼女は息をしようともがいた。",
+    "family": [
+      "struggling 苦戦中の"
+    ],
+    "nuance": "tryより苦しさ・困難が強い。",
+    "quiz_answers": [
+      "彼女は息をしようともがいた。",
+      "彼女は息をしようともがいた"
+    ]
+  },
+  {
+    "word": "sufficiently",
+    "pron": "サフィシェントリー",
+    "pos": "副詞",
+    "core": "必要な分だけ十分に",
+    "meanings": [
+      "十分に"
+    ],
+    "example": "The room was sufficiently large.",
+    "jp": "その部屋は十分に広かった。",
+    "family": [
+      "sufficient 十分な",
+      "insufficient 不十分な"
+    ],
+    "nuance": "enoughより硬め。",
+    "quiz_answers": [
+      "その部屋は十分に広かった。",
+      "その部屋は十分に広かった"
+    ]
+  },
+  {
+    "word": "suspect",
+    "pron": "サスペクト",
+    "pos": "動詞・名詞",
+    "core": "下から見上げるように怪しむ",
+    "meanings": [
+      "疑う",
+      "容疑者"
+    ],
+    "example": "I suspect that he is lying.",
+    "jp": "彼が嘘をついているのではと疑っている。",
+    "family": [
+      "suspicion 疑い",
+      "suspicious 疑わしい"
+    ],
+    "nuance": "doubtは信じない寄り、suspectは怪しいと思う。",
+    "quiz_answers": [
+      "彼が嘘をついているのではと疑っている。",
+      "彼が嘘をついているのではと疑っている"
+    ]
+  },
+  {
+    "word": "suspicion",
+    "pron": "サスピション",
+    "pos": "名詞",
+    "core": "怪しいと思う気持ち",
+    "meanings": [
+      "疑い",
+      "疑念"
+    ],
+    "example": "His behavior raised suspicion.",
+    "jp": "彼の行動は疑いを招いた。",
+    "family": [
+      "suspect 疑う",
+      "suspicious 疑わしい"
+    ],
+    "nuance": "suspectの名詞形。",
+    "quiz_answers": [
+      "彼の行動は疑いを招いた。",
+      "彼の行動は疑いを招いた"
+    ]
+  },
+  {
+    "word": "sweep",
+    "pron": "スウィープ",
+    "pos": "動詞",
+    "core": "さっと払って一面を動かす",
+    "meanings": [
+      "掃く",
+      "一掃する"
+    ],
+    "example": "She swept the floor.",
+    "jp": "彼女は床を掃いた。",
+    "family": [
+      "swept 過去形・過去分詞",
+      "sweeping 広範囲の"
+    ],
+    "nuance": "ほうきで掃く動きから、波や風が一面をさらう意味にも。",
+    "quiz_answers": [
+      "彼女は床を掃いた。",
+      "彼女は床を掃いた"
+    ]
+  },
+  {
+    "word": "sympathize",
+    "pron": "シンパサイズ",
+    "pos": "動詞",
+    "core": "相手の気持ちと一緒に感じる",
+    "meanings": [
+      "同情する",
+      "共感する"
+    ],
+    "example": "I sympathize with her.",
+    "jp": "私は彼女に同情する。",
+    "family": [
+      "sympathy 同情・共感",
+      "sympathetic 同情的な"
+    ],
+    "nuance": "empathizeはより深く相手の立場で感じる。",
+    "quiz_answers": [
+      "私は彼女に同情する。",
+      "私は彼女に同情する"
+    ]
+  },
+  {
+    "word": "take advantage of",
+    "pron": "テイク アドヴァンテージ オヴ",
+    "pos": "熟語",
+    "core": "有利な点をつかんで使う",
+    "meanings": [
+      "利用する",
+      "活用する",
+      "つけこむ"
+    ],
+    "example": "You should take advantage of this chance.",
+    "jp": "この機会を活用すべきだ。",
+    "family": [
+      "advantage 利点"
+    ],
+    "nuance": "良い意味の活用にも、悪い意味のつけこみにもなる。",
+    "quiz_answers": [
+      "この機会を活用すべきだ。",
+      "この機会を活用すべきだ"
+    ]
+  },
+  {
+    "word": "tend to",
+    "pron": "テンド トゥ",
+    "pos": "熟語",
+    "core": "ある方向に傾く",
+    "meanings": [
+      "〜する傾向がある",
+      "〜しがちだ"
+    ],
+    "example": "I tend to sleep late.",
+    "jp": "私は夜更かししがちだ。",
+    "family": [
+      "tendency 傾向"
+    ],
+    "nuance": "alwaysではない。そうなりやすい傾向。",
+    "quiz_answers": [
+      "私は夜更かししがちだ。",
+      "私は夜更かししがちだ"
+    ]
+  },
+  {
+    "word": "throughout",
+    "pron": "スルーアウト",
+    "pos": "前置詞・副詞",
+    "core": "端から端までずっと",
+    "meanings": [
+      "〜の至る所に",
+      "〜の間ずっと"
+    ],
+    "example": "It rained throughout the night.",
+    "jp": "夜通し雨が降った。",
+    "family": [],
+    "nuance": "throughより範囲全体を強調。",
+    "quiz_answers": [
+      "夜通し雨が降った。",
+      "夜通し雨が降った"
+    ]
+  },
+  {
+    "word": "toe",
+    "pron": "トウ",
+    "pos": "名詞",
+    "core": "足の先の小さな部分",
+    "meanings": [
+      "つま先",
+      "足の指"
+    ],
+    "example": "I hurt my toe.",
+    "jp": "私は足の指を痛めた。",
+    "family": [],
+    "nuance": "fingerは手の指、toeは足の指。",
+    "quiz_answers": [
+      "私は足の指を痛めた。",
+      "私は足の指を痛めた"
+    ]
+  },
+  {
+    "word": "tolerate",
+    "pron": "トレレイト",
+    "pos": "動詞",
+    "core": "嫌なものを我慢して受け入れる",
+    "meanings": [
+      "我慢する",
+      "許容する"
+    ],
+    "example": "I cannot tolerate this noise.",
+    "jp": "私はこの騒音に我慢できない。",
+    "family": [
+      "tolerance 我慢・寛容",
+      "tolerant 寛容な"
+    ],
+    "nuance": "put up withより硬め。",
+    "quiz_answers": [
+      "私はこの騒音に我慢できない。",
+      "私はこの騒音に我慢できない"
+    ]
+  },
+  {
+    "word": "track",
+    "pron": "トラック",
+    "pos": "名詞・動詞",
+    "core": "何かが通った跡を追う",
+    "meanings": [
+      "跡",
+      "線路",
+      "追跡する",
+      "記録を追う"
+    ],
+    "example": "We tracked the animal in the snow.",
+    "jp": "私たちは雪の中でその動物を追跡した。",
+    "family": [
+      "keep track of 記録する・把握する"
+    ],
+    "nuance": "足跡→線路→追跡→記録。",
+    "quiz_answers": [
+      "私たちは雪の中でその動物を追跡した。",
+      "私たちは雪の中でその動物を追跡した"
+    ]
+  },
+  {
+    "word": "transmit",
+    "pron": "トランズミット",
+    "pos": "動詞",
+    "core": "向こう側へ送る",
+    "meanings": [
+      "送信する",
+      "伝える",
+      "感染させる"
+    ],
+    "example": "The signal was transmitted by radio.",
+    "jp": "信号は無線で送信された。",
+    "family": [
+      "transmission 送信・伝達",
+      "transmitter 送信機"
+    ],
+    "nuance": "sendより、情報・信号・病気を伝える感じ。",
+    "quiz_answers": [
+      "信号は無線で送信された。",
+      "信号は無線で送信された"
+    ]
+  },
+  {
+    "word": "troop",
+    "pron": "トゥループ",
+    "pos": "名詞",
+    "core": "まとまって動く集団",
+    "meanings": [
+      "部隊",
+      "群れ"
+    ],
+    "example": "Troops entered the town.",
+    "jp": "部隊が町に入った。",
+    "family": [
+      "troops 軍隊"
+    ],
+    "nuance": "soldierは兵士一人、troopは集団。",
+    "quiz_answers": [
+      "部隊が町に入った。",
+      "部隊が町に入った"
+    ]
+  },
+  {
+    "word": "unreal",
+    "pron": "アンリアル",
+    "pos": "形容詞",
+    "core": "現実ではない感じ",
+    "meanings": [
+      "非現実的な",
+      "信じられない"
+    ],
+    "example": "The view was unreal.",
+    "jp": "その景色は現実とは思えなかった。",
+    "family": [
+      "real 現実の",
+      "reality 現実"
+    ],
+    "nuance": "unbelievableに近い褒め言葉にもなる。",
+    "quiz_answers": [
+      "その景色は現実とは思えなかった。",
+      "その景色は現実とは思えなかった"
+    ]
+  },
+  {
+    "word": "upper",
+    "pron": "アッパー",
+    "pos": "形容詞",
+    "core": "上の位置にある",
+    "meanings": [
+      "上の",
+      "上部の"
+    ],
+    "example": "Write your name in the upper box.",
+    "jp": "上の箱に名前を書きなさい。",
+    "family": [
+      "upper class 上流階級",
+      "lower 下の"
+    ],
+    "nuance": "higherは高さ比較、upperは位置が上側。",
+    "quiz_answers": [
+      "上の箱に名前を書きなさい。",
+      "上の箱に名前を書きなさい"
+    ]
+  },
+  {
+    "word": "vary",
+    "pron": "ヴェアリー",
+    "pos": "動詞",
+    "core": "形や程度が変わる",
+    "meanings": [
+      "変わる",
+      "異なる"
+    ],
+    "example": "Prices vary by season.",
+    "jp": "価格は季節によって変わる。",
+    "family": [
+      "various さまざまな",
+      "variation 変化"
+    ],
+    "nuance": "changeより、ものごとによって差がある感じ。",
+    "quiz_answers": [
+      "価格は季節によって変わる。",
+      "価格は季節によって変わる"
+    ]
+  },
+  {
+    "word": "widely",
+    "pron": "ワイドリー",
+    "pos": "副詞",
+    "core": "広い範囲にわたって",
+    "meanings": [
+      "広く",
+      "広範囲に"
+    ],
+    "example": "This song is widely known.",
+    "jp": "この歌は広く知られている。",
+    "family": [
+      "wide 広い",
+      "widespread 広範囲の"
+    ],
+    "nuance": "veryとは違い、範囲の広さ。",
+    "quiz_answers": [
+      "この歌は広く知られている。",
+      "この歌は広く知られている"
+    ]
+  },
+  {
+    "word": "willingness",
+    "pron": "ウィリングネス",
+    "pos": "名詞",
+    "core": "自分からやろうとする気持ち",
+    "meanings": [
+      "意欲",
+      "進んでやる気"
+    ],
+    "example": "Her willingness to help impressed me.",
+    "jp": "彼女の助けようとする意欲に感心した。",
+    "family": [
+      "willing 進んで〜する",
+      "unwilling 気が進まない"
+    ],
+    "nuance": "wantより「引き受けてもよい」感じ。",
+    "quiz_answers": [
+      "彼女の助けようとする意欲に感心した。",
+      "彼女の助けようとする意欲に感心した"
+    ]
+  },
+  {
+    "word": "wipe",
+    "pron": "ワイプ",
+    "pos": "動詞",
+    "core": "表面をこすって消す",
+    "meanings": [
+      "拭く",
+      "拭き取る",
+      "消し去る"
+    ],
+    "example": "Wipe the table.",
+    "jp": "テーブルを拭きなさい。",
+    "family": [
+      "wipe out 一掃する"
+    ],
+    "nuance": "eraseより物理的にぬぐう感じ。",
+    "quiz_answers": [
+      "テーブルを拭きなさい。",
+      "テーブルを拭きなさい"
+    ]
+  },
+  {
+    "word": "with regard to",
+    "pron": "ウィズ リガード トゥ",
+    "pos": "熟語",
+    "core": "〜へ視線を向けると",
+    "meanings": [
+      "〜に関して"
+    ],
+    "example": "With regard to your question, I agree.",
+    "jp": "あなたの質問に関して、私は賛成です。",
+    "family": [
+      "regarding 〜に関して"
+    ],
+    "nuance": "aboutより硬い。",
+    "quiz_answers": [
+      "あなたの質問に関して、私は賛成です。",
+      "あなたの質問に関して、私は賛成です"
+    ]
+  },
+  {
+    "word": "witness",
+    "pron": "ウィットネス",
+    "pos": "名詞・動詞",
+    "core": "その場で見て証言できる人",
+    "meanings": [
+      "目撃者",
+      "証人",
+      "目撃する"
+    ],
+    "example": "She witnessed the accident.",
+    "jp": "彼女はその事故を目撃した。",
+    "family": [
+      "eyewitness 目撃者"
+    ],
+    "nuance": "seeより、事件などを見て証言できるニュアンス。",
+    "quiz_answers": [
+      "彼女はその事故を目撃した。",
+      "彼女はその事故を目撃した"
+    ]
+  }
+]
